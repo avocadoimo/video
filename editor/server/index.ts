@@ -5,6 +5,7 @@ import { scriptRouter } from './routes/script.js';
 import { settingsRouter } from './routes/settings.js';
 import { metadataRouter } from './routes/metadata.js';
 import { actionsRouter } from './routes/actions.js';
+import { telopRouter } from './routes/telop.js';
 
 const app = express();
 const PORT = 3002;
@@ -21,6 +22,7 @@ app.use('/api/script', scriptRouter);
 app.use('/api/settings', settingsRouter);
 app.use('/api/metadata', metadataRouter);
 app.use('/api/actions', actionsRouter);
+app.use('/api/telop', telopRouter);
 
 // Health check
 app.get('/api/health', (_req, res) => {

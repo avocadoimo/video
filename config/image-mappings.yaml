@@ -1,0 +1,12 @@
+# 画像検索クエリのマッピング
+# srcキーに対して検索クエリを明示的に指定できます
+
+mappings:
+  # R-1 2026 予想動画用
+  stage: R-1グランプリ ステージ
+  makishi: 真輝志 芸人
+  jakyokohana: 惹女香花
+  lucifer: ルシファー吉岡
+  kintalo: キンタロー。
+  makoto: ヨネダ2000 誠
+  kaya: かが屋 賀屋

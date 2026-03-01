@@ -1,0 +1,924 @@
+bgm:
+  src: "いつもの風景.mp3"
+  volume: 0.10
+  loop: true
+
+scenes:
+  - id: 1
+    title: 寸劇
+    background: convenience_store
+  - id: 2
+    title: 概要
+    background: blackboard
+  - id: 3
+    title: ネタバレなし感想
+    background: blackboard
+  - id: 4
+    title: ネタバレあり感想
+    background: blackboard
+  - id: 5
+    title: 総評
+    background: blackboard
+
+lines:
+
+# ===== ① 寸劇（導入・茶番）=====
+- id: 0
+  character: zundamon
+  text: いらっしゃいませ〜〜！
+  scene: 1
+  pauseAfter: 5
+  emotion: happy
+  se:
+    src: "入店チャイム.mp3"
+    volume: 0.65
+
+- id: 1
+  character: businessman_old
+  text: あっ、しゃす…あの、かんちせん（換気扇）の、しゅうりにきましぇて…
+  scene: 1
+  pauseAfter: 15
+  emotion: normal
+  se:
+    src: "間抜け1.mp3"
+    volume: 0.65
+
+- id: 2
+  character: zundamon
+  text: えっ？何なのだ？お客さんなのだ？
+  scene: 1
+  pauseAfter: 10
+  emotion: normal
+
+- id: 3
+  character: businessman_old
+  text: いや、だから…えあこんとか、かんちせんの…しゃしゅ…
+  scene: 1
+  pauseAfter: 10
+  emotion: normal
+
+- id: 4
+  character: zundamon
+  text: 何言ってるか全然分かんないのだ！この不審者野郎！
+  scene: 1
+  pauseAfter: 5
+  emotion: shocked
+  se:
+    src: "和太鼓でドン.mp3"
+    volume: 0.65
+
+- id: 5
+  character: businessman_old
+  text: ギャアアアアアアアア！？
+  scene: 1
+  pauseAfter: 20
+  emotion: normal
+  animation:
+    type: slide_out_left
+    duration: 50
+    intensity: 1.2
+  se:
+    src: "爆発1.mp3"
+    volume: 0.65
+
+# ===== ② 概要 =====
+- id: 6
+  character: metan
+  text: ちょっとずんだもん！さっきの理不尽な暴力は一体なんだったのよ…！？
+  displayText: ちょっとずんだもん！さっきの理不尽な暴力は一体何だったのよ…！？
+  scene: 2
+  pauseAfter: 10
+  emotion: worried
+  talkTheme: 導入
+  visual:
+    type: image
+    src: 夜勤事件ポスター.jpg
+    sourceCitation: ©2025「夜勤事件」製作委員会
+
+- id: 7
+  character: zundamon
+  text: なんのことなのだ？気のせいなのだ。
+  displayText: 何のことなのだ？気のせいなのだ。
+  scene: 2
+  pauseAfter: 5
+  emotion: normal
+  talkTheme: 導入
+  visual:
+    type: image
+    src: 夜勤事件ポスター.jpg
+    sourceCitation: ©2025「夜勤事件」製作委員会
+
+- id: 71
+  character: zundamon
+  text: それより、今日紹介する作品は映画『夜勤事件』なのだ！
+  scene: 2
+  pauseAfter: 10
+  emotion: happy
+  talkTheme: 導入
+  se:
+    src: "ジャジャーン.mp3"
+    volume: 0.65
+  visual:
+    type: image
+    src: 夜勤事件ポスター.jpg
+    sourceCitation: ©2025「夜勤事件」製作委員会
+
+- id: 8
+  character: metan
+  text: まず本作の概要からサクッと説明するわね。
+  scene: 2
+  pauseAfter: 10
+  emotion: normal
+  talkTheme: 作品の基本情報
+  visual:
+    type: image
+    src: 夜勤事件ポスター.jpg
+    sourceCitation: ©2025「夜勤事件」製作委員会
+
+- id: 9
+  character: metan
+  text: 『夜勤事件』は、ぜっとせだいを中心に絶大な人気を誇るインディーゲーム制作チーム・チラズアートの大ヒットホラーゲームを実写化した作品よ。
+  displayText: 『夜勤事件』は、Z世代を中心に絶大な人気を誇るインディーゲーム制作チーム・チラズアートの大ヒットホラーゲームを実写化した作品よ。
+  scene: 2
+  pauseAfter: 15
+  emotion: normal
+  talkTheme: 作品の基本情報
+  visual:
+    type: image
+    src: 夜勤事件ポスター.jpg
+    sourceCitation: ©2025「夜勤事件」製作委員会
+
+- id: 10
+  character: zundamon
+  text: チラズアート！ゲーム実況でめちゃくちゃよく見るやつなのだ！
+  scene: 2
+  pauseAfter: 10
+  emotion: normal
+  talkTheme: 作品の基本情報
+  visual:
+    type: image
+    src: 夜勤事件ポスター.jpg
+    sourceCitation: ©2025「夜勤事件」製作委員会
+
+- id: 11
+  character: metan
+  text: 監督は『きさらぎ駅』や『リゾートバイト』など、ネット都市伝説系の映画化で知られる永江二朗監督。
+  scene: 2
+  pauseAfter: 15
+  emotion: normal
+  talkTheme: 監督・スタッフ
+  visual:
+    type: image
+    src: 夜勤事件ポスター.jpg
+    sourceCitation: ©2025「夜勤事件」製作委員会
+
+- id: 12
+  character: metan
+  text: 主演は次世代の若手女優・南琴奈。深夜のコンビニで高時給のワンオペ夜勤を始めた女子大生が、不可解な怪異に巻き込まれていくというストーリーね。
+  scene: 2
+  pauseAfter: 15
+  emotion: normal
+  talkTheme: キャスト・あらすじ
+  visual:
+    type: image
+    src: 南琴奈.jpg
+    sourceCitation: ©2025「夜勤事件」製作委員会
+
+- id: 13
+  character: zundamon
+  text: 永江監督か……『きさらぎ駅』のエフピーエス視点バトルは面白かったから、今回もエンタメ全開で期待できそうなのだ！
+  displayText: 永江監督か……『きさらぎ駅』のFPS視点バトルは面白かったから、今回もエンタメ全開で期待できそうなのだ！
+  scene: 2
+  pauseAfter: 10
+  emotion: happy
+  talkTheme: キャスト・あらすじ
+  visual:
+    type: image
+    src: 南琴奈.jpg
+    sourceCitation: ©2025「夜勤事件」製作委員会
+
+- id: 14
+  character: metan
+  text: それがね……そこがこの映画の「最大の問題点」なのよ。
+  scene: 2
+  pauseAfter: 20
+  emotion: worried
+  talkTheme: キャスト・あらすじ
+  se:
+    src: "ジャン！.mp3"
+    volume: 0.65
+  visual:
+    type: image
+    src: 夜勤事件ポスター.jpg
+    sourceCitation: ©2025「夜勤事件」製作委員会
+
+# ===== ③ ネタバレなし感想 =====
+- id: 15
+  character: metan
+  text: ホラーゲーム原作の映画化と聞いて、大ヒットした『8番出口』を思い浮かべる人も多いんじゃないかしら。
+  scene: 3
+  pauseAfter: 10
+  emotion: normal
+  talkTheme: 総合評価
+  visual:
+    type: image
+    src: 夜勤事件ポスター.jpg
+    sourceCitation: ©2025「夜勤事件」製作委員会
+
+- id: 16
+  character: zundamon
+  text: あの映画化はすごかったのだ！周りの人もみんな観に行ってたのだ！ホラーゲーム映画化のハードルが爆上がりしてるのだ！
+  scene: 3
+  pauseAfter: 10
+  emotion: happy
+  talkTheme: 総合評価
+  visual:
+    type: image
+    src: 夜勤事件ポスター.jpg
+    sourceCitation: ©2025「夜勤事件」製作委員会
+
+- id: 17
+  character: metan
+  text: だからこそ、まず結論から言うわ。あのクオリティを期待して観に行くと、観客全員が総スカンを食らう「Jホラーテンプレ詰め合わせ」の低予算映画よ。
+  scene: 3
+  pauseAfter: 10
+  emotion: shocked
+  talkTheme: 総合評価
+  subtitleStyle: white_black_impact_subtitle
+  se:
+    src: "ジャン！.mp3"
+    volume: 0.65
+  visual:
+    type: image
+    src: 夜勤事件ポスター.jpg
+    sourceCitation: ©2025「夜勤事件」製作委員会
+
+- id: 18
+  character: zundamon
+  text: えっ、いきなり辛口なのだ……！びっくりなのだ。
+  scene: 3
+  pauseAfter: 10
+  emotion: surprised
+  talkTheme: 総合評価
+  se:
+    src: "ショック1.mp3"
+    volume: 0.65
+  visual:
+    type: image
+    src: 夜勤事件ポスター.jpg
+    sourceCitation: ©2025「夜勤事件」製作委員会
+
+- id: 19
+  character: metan
+  text: ホラー映画好きにはかなり厳しい出来だったわ。「どこかで見たことある」演出と設定のオンパレードで、目新しさが皆無だったの。
+  scene: 3
+  pauseAfter: 15
+  emotion: normal
+  talkTheme: 総合評価
+  se:
+    src: "チーン1.mp3"
+    volume: 0.65
+  visual:
+    type: image
+    src: 夜勤事件ポスター.jpg
+    sourceCitation: ©2025「夜勤事件」製作委員会
+
+- id: 20
+  character: metan
+  text: まず怖がらせ方の問題ね。基本的に「静かになったら急に大きい音でドン！」というジャンプスケアばかりで、途中からタイミングが完全に読めちゃうのよ。
+  scene: 3
+  pauseAfter: 15
+  emotion: normal
+  talkTheme: ジャンプスケア問題
+  se:
+    src: "和太鼓でドン.mp3"
+    volume: 0.65
+  visual:
+    type: image
+    src: 夜勤事件ポスター.jpg
+    sourceCitation: ©2025「夜勤事件」製作委員会
+
+- id: 21
+  character: zundamon
+  text: ネットのレビューでも「音で脅かすジャンプスケアに頼りすぎ」「振り返ったら立っている、視点を変えたらそこにいるパターンの連続」って声がめちゃくちゃ多かったのだ。怖さより「またか…」っていう疲労感だけが溜まっていくのだ。
+  scene: 3
+  pauseAfter: 15
+  emotion: normal
+  talkTheme: ジャンプスケア問題
+  visual:
+    type: image
+    src: 夜勤事件ポスター.jpg
+    sourceCitation: ©2025「夜勤事件」製作委員会
+
+- id: 22
+  character: metan
+  text: 何か起きると思わせて、ただ電気が消えて閉じ込められるパターンの連続だったりね。そして何より、演技とキャラクターの違和感よ。主要キャスト以外の大根役者っぷりがノイズになりすぎてるの。
+  scene: 3
+  pauseAfter: 15
+  emotion: sad
+  talkTheme: 棒読み演技問題
+  se:
+    src: "間抜け1.mp3"
+    volume: 0.65
+  visual:
+    type: image
+    src: 男の店員.png
+    sourceCitation: ©2025「夜勤事件」製作委員会
+
+- id: 23
+  character: metan
+  text: ただでさえテンポが悪いのに、それに拍車をかけるレベルの棒読みとかつぜつの悪さ！何言ってるかマジで分からないの！
+  displayText: ただでさえテンポが悪いのに、それに拍車をかけるレベルの棒読みと滑舌の悪さ！何言ってるかマジで分からないの！
+  scene: 3
+  pauseAfter: 10
+  emotion: angry
+  talkTheme: 棒読み演技問題
+  subtitleStyle: red_white_statement_subtitle
+  visual:
+    type: image
+    src: 男の店員.png
+    sourceCitation: ©2025「夜勤事件」製作委員会
+
+- id: 24
+  character: zundamon
+  text: 「棒読みが何かの伏線かと思ったら、マジでただの棒読みだった」って書かれてたのだ。ホラーとは別の意味で震えたのだ……。
+  scene: 3
+  pauseAfter: 15
+  emotion: worried
+  talkTheme: 棒読み演技問題
+  se:
+    src: "間抜け3.mp3"
+    volume: 0.65
+  visual:
+    type: image
+    src: 男の店員.png
+    sourceCitation: ©2025「夜勤事件」製作委員会
+
+- id: 25
+  character: metan
+  text: さらに永江監督への「期待外れ問題」ね。『きさらぎ駅』で見せたようなトンチキなエンタメ展開やアッと驚く仕掛けを期待すると、見事に肩透かしを食らうわ。
+  scene: 3
+  pauseAfter: 15
+  emotion: normal
+  talkTheme: 永江監督への期待外れ
+  se:
+    src: "チリン.mp3"
+    volume: 0.65
+  visual:
+    type: image
+    src: 夜勤事件ポスター.jpg
+    sourceCitation: ©2025「夜勤事件」製作委員会
+
+- id: 26
+  character: metan
+  text: 今回は無駄に真面目な直球ホラーをやろうとして、逆にスベってダレてしまった印象ね。
+  scene: 3
+  pauseAfter: 10
+  emotion: sad
+  talkTheme: 永江監督への期待外れ
+  se:
+    src: "チーン1.mp3"
+    volume: 0.65
+  visual:
+    type: image
+    src: 夜勤事件ポスター.jpg
+    sourceCitation: ©2025「夜勤事件」製作委員会
+
+- id: 27
+  character: zundamon
+  text: 雰囲気作りは悪くないのに、なんだか勿体ないのだ…。
+  scene: 3
+  pauseAfter: 20
+  emotion: worried
+  talkTheme: 永江監督への期待外れ
+  se:
+    src: "チリン.mp3"
+    volume: 0.65
+  visual:
+    type: image
+    src: 夜勤事件ポスター.jpg
+    sourceCitation: ©2025「夜勤事件」製作委員会
+
+# ===== ④ ネタバレあり感想 =====
+- id: 28
+  character: metan
+  text: さあ、ここからは物語の核心に少し触れる範囲で、さらに深くツッコんでいくわよ！
+  scene: 4
+  pauseAfter: 10
+  emotion: normal
+  talkTheme: 核心ツッコミ
+  se:
+    src: "ビシッとツッコミ1.mp3"
+    volume: 0.65
+  visual:
+    type: image
+    src: 夜勤事件ポスター.jpg
+    sourceCitation: ©2025「夜勤事件」製作委員会
+
+- id: 29
+  character: metan
+  text: ただ、ダメ出しばかりじゃアレだから、まずは映画ならではの「良かった点」から語りましょうか。
+  scene: 4
+  pauseAfter: 10
+  emotion: happy
+  talkTheme: 良かった点
+  visual:
+    type: image
+    src: 夜勤事件ポスター.jpg
+    sourceCitation: ©2025「夜勤事件」製作委員会
+
+- id: 30
+  character: zundamon
+  text: おっ！褒めるところもあるのだ？
+  scene: 4
+  pauseAfter: 10
+  emotion: surprised
+  talkTheme: 良かった点
+  visual:
+    type: image
+    src: 夜勤事件ポスター.jpg
+    sourceCitation: ©2025「夜勤事件」製作委員会
+
+- id: 31
+  character: metan
+  text: ええ、後半の伏線回収はなかなか秀逸だったわ。例えば、主人公が事情聴取中にやたらと時計を気にしているシーン。あれ、ただ時間を持て余してるんじゃなくて、実は「呪いのエスディーカードを誰かに早く見てもらうため（タイムリミットが迫っているから）」っていう伏線だったのよ。
+  displayText: ええ、後半の伏線回収はなかなか秀逸だったわ。例えば、主人公が事情聴取中にやたらと時計を気にしているシーン。あれ、ただ時間を持て余してるんじゃなくて、実は「呪いのSDカードを誰かに早く見てもらうため（タイムリミットが迫っているから）」っていう伏線だったのよ。
+  scene: 4
+  pauseAfter: 15
+  emotion: normal
+  talkTheme: 良かった点
+  visual:
+    type: image
+    src: コンビニ内.jpg
+    sourceCitation: ©2025「夜勤事件」製作委員会
+
+- id: 32
+  character: zundamon
+  text: なるほど！それはゲームにはない映画ならではの面白い解釈なのだ！
+  scene: 4
+  pauseAfter: 10
+  emotion: happy
+  talkTheme: 良かった点
+  visual:
+    type: image
+    src: コンビニ内.jpg
+    sourceCitation: ©2025「夜勤事件」製作委員会
+
+- id: 33
+  character: metan
+  text: さらに、車に乗ってコンビニを監視している不審者が、主人公と目が合うと慌てて逃げ出すシーン。あれも後から「彼女は店長の死を目撃していて、主人公が殺害犯だと思っているから逃げた」ってことが分かるの。
+  scene: 4
+  pauseAfter: 15
+  emotion: normal
+  talkTheme: 良かった点
+  visual:
+    type: image
+    src: コンビニ内.jpg
+    sourceCitation: ©2025「夜勤事件」製作委員会
+
+- id: 34
+  character: zundamon
+  text: え？主人公が犯人なのだ？
+  scene: 4
+  pauseAfter: 10
+  emotion: surprised
+  talkTheme: 良かった点
+  se:
+    src: "ショック1.mp3"
+    volume: 0.65
+  visual:
+    type: image
+    src: コンビニ内.jpg
+    sourceCitation: ©2025「夜勤事件」製作委員会
+
+- id: 35
+  character: metan
+  text: 実は主人公、怪異に憑依されて地下室で店長を殺していた可能性が高いのよ。その断片的な事実が後から繋がる構成は、ホラーミステリーとして悪くなかったわ。
+  scene: 4
+  pauseAfter: 15
+  emotion: normal
+  talkTheme: 良かった点
+  visual:
+    type: image
+    src: コンビニ内.jpg
+    sourceCitation: ©2025「夜勤事件」製作委員会
+
+- id: 36
+  character: zundamon
+  text: おおー！ちゃんと練られている部分もあるのだ！
+  scene: 4
+  pauseAfter: 10
+  emotion: happy
+  talkTheme: 良かった点
+  se:
+    src: "クイズ正解1.mp3"
+    volume: 0.65
+  visual:
+    type: image
+    src: コンビニ内.jpg
+    sourceCitation: ©2025「夜勤事件」製作委員会
+
+- id: 37
+  character: metan
+  text: 他にも、原作ゲームファンからは再現度の高さが評価されているわ。「だいいちや」とテロップが出る見せ方や、前半の一人称視点の撮り方は臨場感があって好評だったのよ。
+  displayText: 他にも、原作ゲームファンからは再現度の高さが評価されているわ。「第一夜」とテロップが出る見せ方や、前半の一人称視点の撮り方は臨場感があって好評だったのよ。
+  scene: 4
+  pauseAfter: 15
+  emotion: happy
+  talkTheme: 良かった点
+  visual:
+    type: image
+    src: コンビニ内.jpg
+    sourceCitation: ©2025「夜勤事件」製作委員会
+
+- id: 38
+  character: zundamon
+  text: 僕も「夏なのにおでんの場所がまだある」みたいな細かいこねたの再現にはめっちゃ興奮したのだ！こういうところはゲームへの愛を感じるのだ！
+  displayText: 僕も「夏なのにおでんの場所がまだある」みたいな細かい小ネタの再現にはめっちゃ興奮したのだ！こういうところはゲームへの愛を感じるのだ！
+  scene: 4
+  pauseAfter: 10
+  emotion: happy
+  talkTheme: 良かった点
+  visual:
+    type: image
+    src: コンビニ内.jpg
+    sourceCitation: ©2025「夜勤事件」製作委員会
+
+- id: 39
+  character: metan
+  text: それに、ゲームのマルチエンディングの分岐を、映画では「別々の人物の視点」で見せるっていう映画オリジナルの構成も、ちょうどいい塩梅の解釈だったわね。
+  scene: 4
+  pauseAfter: 15
+  emotion: normal
+  talkTheme: 良かった点
+  visual:
+    type: image
+    src: コンビニ内.jpg
+    sourceCitation: ©2025「夜勤事件」製作委員会
+
+- id: 40
+  character: metan
+  text: ……でもね！！褒められるのはそこまでよ！ここからが問題なんだけど、全体的な演出とオリジナル展開が、完全に『リング』と『呪怨』じゃないの！！
+  scene: 4
+  pauseAfter: 10
+  emotion: shocked
+  talkTheme: リング・呪怨パクリ問題
+  subtitleStyle: red_white_statement_subtitle
+  se:
+    src: "ビシッとツッコミ1.mp3"
+    volume: 0.65
+  visual:
+    type: image
+    src: コンビニ内.jpg
+    sourceCitation: ©2025「夜勤事件」製作委員会
+
+- id: 41
+  character: zundamon
+  text: ちょっと待って、どういうことなのだ？コンビニの話じゃないのだ？
+  scene: 4
+  pauseAfter: 10
+  emotion: surprised
+  talkTheme: リング・呪怨パクリ問題
+  visual:
+    type: image
+    src: コンビニ内.jpg
+    sourceCitation: ©2025「夜勤事件」製作委員会
+
+- id: 42
+  character: metan
+  text: 「差出人不明のエスディーカードが届き、それを見ると呪われる」「他人に渡せば助かる」……って、それブイエイチエステープがエスディーカードにアップデートされただけの『リング』なのよ！しかも本来のゲームにあった呪いのビデオテープを謎にエスディーカードに変えてるせいで怖さが半減してるの！
+  displayText: 「差出人不明のSDカードが届き、それを見ると呪われる」「他人に渡せば助かる」……って、それVHSテープがSDカードにアップデートされただけの『リング』なのよ！しかも本来のゲームにあった呪いのビデオテープを謎にSDカードに変えてるせいで怖さが半減してるの！
+  scene: 4
+  pauseAfter: 15
+  emotion: shocked
+  talkTheme: リング・呪怨パクリ問題
+  visual:
+    type: image
+    src: コンビニ内.jpg
+    sourceCitation: ©2025「夜勤事件」製作委員会
+
+- id: 43
+  character: zundamon
+  text: ネットでも「エスディーカードコピーして呪い回避って……ん？貞子かな？」って総ツッコミだったのだ。「自動ドアが勝手に開く」恐怖演出だったのに何故か手動ドアに改変されてたり、わざわざ怖さを半減させる謎のアレンジをしてるのだ。
+  displayText: ネットでも「SDカードコピーして呪い回避って……ん？貞子かな？」って総ツッコミだったのだ。「自動ドアが勝手に開く」恐怖演出だったのに何故か手動ドアに改変されてたり、わざわざ怖さを半減させる謎のアレンジをしてるのだ。
+  scene: 4
+  pauseAfter: 15
+  emotion: normal
+  talkTheme: リング・呪怨パクリ問題
+  visual:
+    type: image
+    src: コンビニ内.jpg
+    sourceCitation: ©2025「夜勤事件」製作委員会
+
+- id: 44
+  character: metan
+  text: しかも出てくる幽霊のビジュアルが「白塗りの男の子」と「這い寄る女」で、もろに『呪怨』なの！堂々とリスペクトしすぎていて開いた口が塞がらないわ！
+  scene: 4
+  pauseAfter: 15
+  emotion: shocked
+  talkTheme: 幽霊ビジュアル問題
+  se:
+    src: "ジャジャーン.mp3"
+    volume: 0.65
+  visual:
+    type: image
+    src: コンビニ内.jpg
+    sourceCitation: ©2025「夜勤事件」製作委員会
+
+- id: 45
+  character: zundamon
+  text: あの男の子の体育座りなんて、どう見ても俊雄くんにしか見えなかったのだ！オリジナリティはどこに置いてきたのだ……。
+  scene: 4
+  pauseAfter: 15
+  emotion: worried
+  talkTheme: 幽霊ビジュアル問題
+  se:
+    src: "間抜け5.mp3"
+    volume: 0.65
+  visual:
+    type: image
+    src: コンビニ内.jpg
+    sourceCitation: ©2025「夜勤事件」製作委員会
+
+- id: 46
+  character: metan
+  text: それに、チラズアート作品特有の「人の気持ち悪さ」みたいなのが足りないのよね。家や通路、呪いの映像なんかが変に小綺麗になってて、原作の不気味な雰囲気が消えちゃってるのよ。
+  scene: 4
+  pauseAfter: 15
+  emotion: sad
+  talkTheme: 幽霊ビジュアル問題
+  se:
+    src: "チーン1.mp3"
+    volume: 0.65
+  visual:
+    type: image
+    src: コンビニ内.jpg
+    sourceCitation: ©2025「夜勤事件」製作委員会
+
+- id: 47
+  character: zundamon
+  text: ゲームの恐怖演出やセリフ回しをそのまま実写でやろうとした弊害で、キャラクターの行動理念が全く分からなくなるのも気になったのだ。「いきなりコンビニがテレビだらけになる」みたいな場面も、映画だけだと理解が難しいのだ。
+  scene: 4
+  pauseAfter: 15
+  emotion: normal
+  talkTheme: 幽霊ビジュアル問題
+  visual:
+    type: image
+    src: コンビニ内.jpg
+    sourceCitation: ©2025「夜勤事件」製作委員会
+
+- id: 48
+  character: metan
+  text: 次に、都合のいいキャラクター問題ね。某ドラマの「ライフのほうが安いので」でお馴染みのホームレスのおじいさんが、なぜか呪いの回避方法から事件の背景まで全知全能レベルで知っていて、主人公に全部セリフで説明してくれるの。
+  scene: 4
+  pauseAfter: 15
+  emotion: normal
+  talkTheme: 謎の伏線放置問題
+  visual:
+    type: image
+    src: 地面師おじさん.jpg
+    sourceCitation: ©2024NETFLIX
+
+- id: 49
+  character: zundamon
+  text: 正直、あの謎のホームレス爺は都合よく使いすぎなのだ。背景が一切説明されないから、ただの便利な解説用舞台装置にしか見えなかったのだ。
+  scene: 4
+  pauseAfter: 15
+  emotion: normal
+  talkTheme: 謎の伏線放置問題
+  se:
+    src: "間抜け3.mp3"
+    volume: 0.65
+  visual:
+    type: image
+    src: 地面師おじさん.jpg
+    sourceCitation: ©2024NETFLIX
+
+- id: 50
+  character: metan
+  text: さらにヤバいのが、コンビニの船橋先輩ね。主人公のストーカーを追っているという設定だったけど、主人公が着替えてる更衣室に隠れたり、隠しカメラを設置したり、もはや犯罪レベルなのよ。
+  scene: 4
+  pauseAfter: 8
+  emotion: normal
+  talkTheme: 謎の伏線放置問題
+  visual:
+    type: image
+    src: 男の店員.png
+    sourceCitation: ©2025「夜勤事件」製作委員会
+
+- id: 501
+  character: metan
+  text: しまいにはただのエアコン業者をストーカーと勘違いしてバールで襲うシーンがあって、ある意味そこが一番の恐怖ポイントだったわ。
+  scene: 4
+  pauseAfter: 15
+  emotion: normal
+  talkTheme: 謎の伏線放置問題
+  visual:
+    type: image
+    src: 男の店員.png
+    sourceCitation: ©2025「夜勤事件」製作委員会
+
+- id: 51
+  character: zundamon
+  text: そんなシーンがあったのだ！？幽霊よりも、勘違いでバールを振り回す生きてる人間の方がよっぽど怖いのだ…。
+  scene: 4
+  pauseAfter: 10
+  emotion: surprised
+  talkTheme: 謎の伏線放置問題
+  se:
+    src: "絶望.mp3"
+    volume: 0.65
+  visual:
+    type: image
+    src: 男の店員.png
+    sourceCitation: ©2025「夜勤事件」製作委員会
+
+- id: 52
+  character: metan
+  text: なんかさっき同じような光景を見た気はするんだけど、気のせいかしら。
+  scene: 4
+  pauseAfter: 40
+  emotion: thinking
+  talkTheme: 謎の伏線放置問題
+  visual:
+    type: image
+    src: 男の店員.png
+    sourceCitation: ©2025「夜勤事件」製作委員会
+
+- id: 521
+  character: zundamon
+  text: ……
+  scene: 4
+  pauseAfter: 90
+  emotion: lookup
+  talkTheme: 謎の伏線放置問題
+  se:
+    src: "木魚ポク・ポク・ポク.mp3"
+    volume: 0.65
+  visual:
+    type: image
+    src: 男の店員.png
+    sourceCitation: ©2025「夜勤事件」製作委員会
+
+- id: 53
+  character: metan
+  text: そしてキャラクターの粗だけじゃなくて、ストーリー自体にも雑な部分が目立つのよね。
+  scene: 4
+  pauseAfter: 10
+  emotion: normal
+  talkTheme: 意味不明なCパート
+  visual:
+    type: image
+    src: 男の店員.png
+    sourceCitation: ©2025「夜勤事件」製作委員会
+
+- id: 54
+  character: zundamon
+  text: それに、伏線もかなり放置されているのだ。急にお守りを渡してくる謎のおばさんとか、そもそも主人公に一番最初のエスディーカードを送った犯人は誰だったのかとか、投げっぱなしで終わる部分が多いのだ。
+  displayText: それに、伏線もかなり放置されているのだ。急にお守りを渡してくる謎のおばさんとか、そもそも主人公に一番最初のSDカードを送った犯人は誰だったのかとか、投げっぱなしで終わる部分が多いのだ。
+  scene: 4
+  pauseAfter: 15
+  emotion: worried
+  talkTheme: 意味不明なCパート
+
+- id: 55
+  character: metan
+  text: 極めつけは、エンドロール後の「シーパート」よ。さっきの主人公が殺人犯かもしれない考察に繋がる大事なシーンなんだけど。でも、これが一瞬過ぎて説明不足過ぎるのよ。
+  displayText: 極めつけは、エンドロール後の「Cパート」よ。さっきの主人公が殺人犯かもしれない考察に繋がる大事なシーンなんだけど。でも、これが一瞬過ぎて説明不足過ぎるのよ。
+  scene: 4
+  pauseAfter: 15
+  emotion: sad
+  talkTheme: 意味不明なCパート
+  se:
+    src: "間抜け5.mp3"
+    volume: 0.65
+
+- id: 56
+  character: zundamon
+  text: ネットでも「最後のシーンはどういうことなのだ？誰か解説求む」って声が続出だったのだ。考察させる余白というより、ただの説明放棄なのだ……。
+  displayText: ネットでも「最後のCパートはどういうことなのだ？誰か解説求む」って声が続出だったのだ。考察させる余白というより、ただの説明放棄なのだ……。
+  scene: 4
+  pauseAfter: 20
+  emotion: worried
+  talkTheme: 意味不明なCパート
+  visual:
+    type: image
+    src: 男の店員.png
+    sourceCitation: ©2025「夜勤事件」製作委員会
+
+# ===== ⑤ 総評 =====
+- id: 57
+  character: metan
+  text: では総評に入るわ。ネットの意見も含めてまとめていくわね。
+  scene: 5
+  pauseAfter: 10
+  emotion: normal
+  talkTheme: ネット評価
+  visual:
+    type: image
+    src: 夜勤事件ポスター.jpg
+    sourceCitation: ©2025「夜勤事件」製作委員会
+
+- id: 58
+  character: metan
+  text: 原作ゲームファンからは「エフピーエス視点の再現や前半の不気味な雰囲気は良かった」という声もあるわ。でも全体的には「パクリ要素が酷い」「オチが雑」という辛辣な意見が多いわね。
+  displayText: 原作ゲームファンからは「FPS視点の再現や前半の不気味な雰囲気は良かった」という声もあるわ。でも全体的には「パクリ要素が酷い」「オチが雑」という辛辣な意見が多いわね。
+  scene: 5
+  pauseAfter: 15
+  emotion: normal
+  talkTheme: ネット評価
+  visual:
+    type: image
+    src: 夜勤事件ポスター.jpg
+    sourceCitation: ©2025「夜勤事件」製作委員会
+
+- id: 59
+  character: metan
+  text: でもね！そんな中、多くのレビューで唯一一致していた満点要素があるの。それは……主演・南琴奈の顔面よ！！
+  scene: 5
+  pauseAfter: 10
+  emotion: excited
+  talkTheme: 南琴奈の顔面問題
+  subtitleStyle: gorgeous_gold_shadow
+  visual:
+    type: image
+    src: 南琴奈.jpg
+    sourceCitation: ©2025「夜勤事件」製作委員会
+  se:
+    src: "きらーん1.mp3"
+    volume: 0.65
+
+- id: 60
+  character: zundamon
+  text: 「南琴奈みたいな爆美女が深夜のコンビニをワンオペしてるのが一番のファンタジー」「怯える表情が最高だった」と大絶賛だったのだ！
+  scene: 5
+  pauseAfter: 15
+  emotion: happy
+  talkTheme: 南琴奈の顔面問題
+  visual:
+    type: image
+    src: 南琴奈.jpg
+    sourceCitation: ©2025「夜勤事件」製作委員会
+
+- id: 61
+  character: metan
+  text: 彼女の長編プロモーションビデオとして見れば、チケット代の価値は十分あるわね。
+  scene: 5
+  pauseAfter: 15
+  emotion: normal
+  talkTheme: 南琴奈の顔面問題
+  visual:
+    type: image
+    src: 南琴奈.jpg
+    sourceCitation: ©2025「夜勤事件」製作委員会
+
+- id: 62
+  character: metan
+  text: まとめると、ホラー初心者やデートムービーにはいいかもしれないけど、目の肥えたホラーファンや、永江監督特有の「狂気とエンタメ」を期待した人には肩透かしな映画ね。
+  scene: 5
+  pauseAfter: 15
+  emotion: normal
+  talkTheme: まとめ
+  visual:
+    type: image
+    src: 夜勤事件ポスター.jpg
+    sourceCitation: ©2025「夜勤事件」製作委員会
+
+- id: 63
+  character: zundamon
+  text: 観るなら期待値を限界まで下げて、ツッコミを入れながら楽しむのが正解かもしれないのだ！あと、エアコン業者には優しくするのだ！
+  scene: 5
+  pauseAfter: 15
+  emotion: normal
+  talkTheme: まとめ
+  visual:
+    type: image
+    src: 夜勤事件ポスター.jpg
+    sourceCitation: ©2025「夜勤事件」製作委員会
+
+- id: 64
+  character: metan
+  text: というわけで今回は映画『夜勤事件』のレビューをやったわ！観たことある人はぜひコメントで感想を聞かせてね！
+  scene: 5
+  pauseAfter: 10
+  emotion: happy
+  talkTheme: まとめ
+  visual:
+    type: image
+    src: 夜勤事件ポスター.jpg
+    sourceCitation: ©2025「夜勤事件」製作委員会
+
+- id: 65
+  character: zundamon
+  text: 高評価とチャンネル登録もよろしくなのだ！次回もお楽しみなのだ〜！
+  scene: 5
+  pauseAfter: 30
+  emotion: happy
+  talkTheme: まとめ
+  se:
+    src: "歓声と拍手.mp3"
+    volume: 0.65
+  visual:
+    type: image
+    src: 夜勤事件ポスター.jpg
+    sourceCitation: ©2025「夜勤事件」製作委員会

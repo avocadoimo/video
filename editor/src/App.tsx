@@ -3,12 +3,13 @@ import { Header } from './components/layout/Header';
 import { Sidebar } from './components/layout/Sidebar';
 import { ScriptTable } from './components/script/ScriptTable';
 import { SettingsForm } from './components/settings/SettingsForm';
+import { TelopStyleEditor } from './components/telop/TelopStyleEditor';
 import { useScript } from './hooks/useScript';
 import { useSettings } from './hooks/useSettings';
 import { useMetadata } from './hooks/useMetadata';
 
 function App() {
-  const [currentTab, setCurrentTab] = useState<'script' | 'settings'>('script');
+  const [currentTab, setCurrentTab] = useState<'script' | 'settings' | 'telop'>('script');
   const [isGenerating, setIsGenerating] = useState(false);
 
   const { script, loading: scriptLoading, error: scriptError, updateLine, createLine, deleteLine, refresh: refreshScript } = useScript();
@@ -92,6 +93,9 @@ function App() {
                 refreshSettings();
               }}
             />
+          )}
+          {currentTab === 'telop' && (
+            <TelopStyleEditor />
           )}
         </main>
       </div>

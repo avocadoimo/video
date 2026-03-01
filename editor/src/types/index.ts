@@ -35,6 +35,7 @@ export interface ScriptLine {
   durationInFrames: number;
   pauseAfter: number;
   emotion?: string;
+  subtitleStyle?: string;
   visual?: VisualContent;
   se?: SoundEffect;
 }

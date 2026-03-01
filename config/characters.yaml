@@ -15,9 +15,72 @@ metan:
   color: "#FF1493"
   defaultPauseAfter: 15
 
+tsumugi:
+  name: 春日部つむぎ
+  speakerId: 8
+  position: left
+  color: "#DAA520"
+  defaultPauseAfter: 15
+
 kuro_zunda:
   name: くろずんだ
   speakerId: null  # VOICEVOX非対応
   position: right
   color: "#333333"
+  defaultPauseAfter: 15
+
+aoyama_passionate:
+  name: 青山龍星（熱血）
+  speakerId: 81
+  position: center
+  color: "#FF4500"
+  defaultPauseAfter: 10
+
+kurono:
+  name: 玄野武宏
+  speakerId: 11
+  position: center
+  color: "#4169E1"
+  defaultPauseAfter: 10
+
+mochiko:
+  name: もち子さん
+  speakerId: 20
+  position: center
+  color: "#FF69B4"
+  defaultPauseAfter: 10
+
+businessman_old:
+  name: ビジネスマン
+  speakerId: 13
+  position: center
+  color: "#FF8C00"  # ダークオレンジ（寸劇専用色）
+  defaultPauseAfter: 10
+
+woman_summer:
+  name: 夏服の女性
+  speakerId: 2
+  position: left
+  color: "#DA70D6"  # オーキッド（寸劇専用色）
+  defaultPauseAfter: 10
+
+stand_businessman_ojisan:
+  name: ビジネスマンおじさん
+  speakerId: 20  # もち子さん（優しい女性声）
+  position: left
+  color: "#9370DB"  # ミディアムパープル（寸劇専用色）
+  defaultPauseAfter: 10
+
+himan_pocchari05_man:
+  name: ぽっちゃり男性
+  speakerId: 81  # 青山龍星（熱血・元気な男性声）
+  position: right
+  color: "#1E90FF"  # ドジャーブルー（寸劇専用色）
+  defaultPauseAfter: 10
+
+ankomon:
+  name: あんこもん
+  speakerId: 113  # あんこもん（ノーマル）
+  position: right
+  color: "#8B0000"  # ダークレッド
   defaultPauseAfter: 15

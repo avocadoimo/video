@@ -7,24 +7,19 @@
 # フォント設定
 # -------------------------------------------
 font:
-  # 字幕のフォント（Googleフォント名またはシステムフォント名）
-  # 例: "Noto Sans JP", "M PLUS Rounded 1c", "Kosugi Maru", "Zen Maru Gothic"
+  # 字幕のフォント（ずんだもん・めたんの基本字幕用）
   family: "M PLUS Rounded 1c"
 
   # フォントサイズ（ピクセル）
   size: 70
 
   # フォントの太さ（normal, bold, 100-900）
-  # 900 = エクストラボールド（黒板風に最適）
   weight: "900"
 
   # 字幕の文字色
-  # 直接色コードを指定: "#ffffff", "#ff0000" など
   color: "#ffffff"
 
-  # アウトラインの色
-  # "character": キャラクターごとの色（colors.zundamon / colors.metan）を使用
-  # または直接色コードを指定
+  # アウトラインの色（キャラクターごとの色を使用）
   outlineColor: "character"
   innerOutlineColor: "none"
 
@@ -52,7 +47,8 @@ subtitle:
 character:
   # キャラクターの高さ（ピクセル）
   # コンテンツを大きく表示したい場合は小さくする
-  height: 275
+  # 全身イラストの場合は600-800程度が推奨
+  height: 700
 
   # キャラクター画像を使用するか
   # false: プレースホルダー表示

@@ -1,0 +1,75 @@
+{
+  "current": "超かぐや姫討論-20260226-20260226",
+  "projects": [
+    {
+      "id": "フラットアース解説-20260208",
+      "title": "フラットアース解説",
+      "createdAt": "2026-02-08T07:32:03.747Z",
+      "lastModified": "2026-02-08T07:32:03.747Z",
+      "status": "draft"
+    },
+    {
+      "id": "R1-2026-prediction-20260209",
+      "title": "R1-2026-prediction-20260209",
+      "createdAt": "2026-02-09T00:15:00.000Z",
+      "lastModified": "2026-02-09T00:15:00.000Z",
+      "status": "draft"
+    },
+    {
+      "id": "zensho-documentary-20260209",
+      "title": "zensho-documentary",
+      "createdAt": "2026-02-09T18:16:00.756Z",
+      "lastModified": "2026-02-09T18:16:00.756Z",
+      "status": "draft"
+    },
+    {
+      "id": "口パクテスト漫談-20260211",
+      "title": "口パクテスト漫談",
+      "createdAt": "2026-02-11T15:24:17.439Z",
+      "lastModified": "2026-02-11T15:24:17.440Z",
+      "status": "draft"
+    },
+    {
+      "id": "バラエティテロップテスト-20260211",
+      "title": "バラエティテロップテスト",
+      "createdAt": "2026-02-11T15:30:46.266Z",
+      "lastModified": "2026-02-11T15:30:46.266Z",
+      "status": "draft"
+    },
+    {
+      "id": "ドリームワークス設立秘話-20260211",
+      "title": "ドリームワークス設立秘話",
+      "createdAt": "2026-02-11T16:17:01.011Z",
+      "lastModified": "2026-02-11T16:17:01.011Z",
+      "status": "draft"
+    },
+    {
+      "id": "はま寿司tier表-20260216",
+      "title": "はま寿司tier表",
+      "createdAt": "2026-02-16T16:27:16.641Z",
+      "lastModified": "2026-02-16T16:27:16.641Z",
+      "status": "draft"
+    },
+    {
+      "id": "超かぐや姫-20260218",
+      "title": "超かぐや姫",
+      "createdAt": "2026-02-18T12:04:06.958Z",
+      "lastModified": "2026-02-18T12:04:06.958Z",
+      "status": "draft"
+    },
+    {
+      "id": "夜勤事件レビュー-20260224",
+      "title": "夜勤事件レビュー",
+      "createdAt": "2026-02-24T12:48:52.849Z",
+      "lastModified": "2026-02-24T12:48:52.849Z",
+      "status": "draft"
+    },
+    {
+      "id": "超かぐや姫討論-20260226-20260226",
+      "title": "超かぐや姫討論-20260226",
+      "createdAt": "2026-02-26T12:56:39.428Z",
+      "lastModified": "2026-02-26T12:56:39.428Z",
+      "status": "draft"
+    }
+  ]
+}

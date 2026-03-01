@@ -1,6 +1,33 @@
 import { useState, useEffect } from 'react';
 import type { ScriptLine, Metadata } from '../../types';
 
+const PRO_TELOP_STYLES = [
+  { id: 'auto', label: '(自動 / emotionから)' },
+  { id: 'gorgeous_gold', label: 'No.1 ゴージャス金フチ' },
+  { id: 'gorgeous_gold_shadow', label: 'No.2 金色の衝撃' },
+  { id: 'angry_warning_red_glow', label: 'No.3 激怒・警告' },
+  { id: 'mask_judgement', label: 'No.4 絶妙にダサい判定' },
+  { id: 'purple_brush_bar', label: 'No.5 紫帯・手書き白テロップ' },
+  { id: 'downtown_banner', label: 'No.6 水ダウ風バナー' },
+  { id: 'hanshin_fan_panel', label: 'No.7 水ダウ風・名前テロップ' },
+  { id: 'downtown_gold_subtitle', label: 'No.8 水ダウ風・金字幕' },
+  { id: 'ametalk_colorful_banner', label: 'No.9 アメトーク風・カラフル' },
+  { id: 'ametalk_nyokan_banner', label: 'No.10 アメトーク風・尿管結石' },
+  { id: 'white_black_impact_subtitle', label: 'No.11 白太字・黒フチ字幕' },
+  { id: 'red_white_statement_subtitle', label: 'No.12 赤白・黒フチ字幕' },
+  { id: 'ikura_price_red_mincho', label: 'No.13 いくら値段・赤明朝' },
+  { id: 'font_quick_look', label: 'No.14 フォント早見表' },
+  { id: 'dangerous_pick_compare', label: 'No.15 危険ピック比較' },
+  { id: 'talk_not_entering_compare', label: 'No.16 話入ってこない' },
+  { id: 'dekiru_otoko_gold_kozuka', label: 'No.17 できる男・金小塚' },
+  { id: 'horror_telop_viewer', label: 'No.20 ホラーテロップ' },
+  { id: 'tsukkomi_chikara_dzuyoku', label: 'No.28 ツッコミ力強' },
+  { id: 'variety_full_overlay_30', label: 'No.30 バラエティフルオーバーレイ' },
+  { id: 'variety_split_burst_31', label: 'No.31 バラエティスプリットバースト' },
+  { id: 'variety_game_ticker_32', label: 'No.32 ゲームティッカー' },
+  { id: 'variety_midnight_pop_33', label: 'No.33 ミッドナイトポップ' },
+];
+
 interface ScriptEditorProps {
   line: ScriptLine;
   metadata: Metadata;
@@ -281,6 +308,22 @@ export function ScriptEditor({
                 />
               </div>
             </div>
+          </div>
+
+          {/* Subtitle Style */}
+          <div className="border-t pt-4">
+            <h4 className="text-sm font-medium text-gray-700 mb-2">字幕スタイル (Subtitle Style)</h4>
+            <select
+              value={formData.subtitleStyle || 'auto'}
+              onChange={(e) => handleChange('subtitleStyle', e.target.value === 'auto' ? undefined : e.target.value)}
+              className="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+            >
+              {PRO_TELOP_STYLES.map((style) => (
+                <option key={style.id} value={style.id}>
+                  {style.label}
+                </option>
+              ))}
+            </select>
           </div>
 
           {/* Actions */}

@@ -16,10 +16,35 @@ import { execSync } from "child_process";
 
 const ROOT_DIR = process.cwd();
 
+// プロジェクト情報を読み込み
+const PROJECTS_JSON = path.join(ROOT_DIR, "projects/projects.json");
+let OUTPUT_DIR = path.join(ROOT_DIR, "public/voices");
+
+try {
+  const projectsData = JSON.parse(fs.readFileSync(PROJECTS_JSON, "utf-8"));
+  if (projectsData.current) {
+    const currentProjectDir = path.join(ROOT_DIR, "projects", projectsData.current);
+    OUTPUT_DIR = path.join(currentProjectDir, "voices");
+    console.log(`📂 出力先: projects/${projectsData.current}/voices`);
+  }
+} catch (e) {
+  console.log("⚠️ プロジェクト情報が見つかりません。public/voicesに出力します。");
+}
+
+// 音声生成前にvoicesフォルダを空にする（他プロジェクトの音声が混入しないように）
+if (fs.existsSync(OUTPUT_DIR)) {
+  const existingFiles = fs.readdirSync(OUTPUT_DIR).filter(f => f.endsWith(".wav"));
+  if (existingFiles.length > 0) {
+    existingFiles.forEach(f => fs.rmSync(path.join(OUTPUT_DIR, f)));
+    console.log(`🗑️ 既存の音声ファイルを削除: ${existingFiles.length}個`);
+  }
+} else {
+  fs.mkdirSync(OUTPUT_DIR, { recursive: true });
+}
+
 // 設定読み込み
 const CONFIG_PATH = path.join(ROOT_DIR, "src/config.ts");
 const SCRIPT_PATH = path.join(ROOT_DIR, "src/data/script.ts");
-const OUTPUT_DIR = path.join(ROOT_DIR, "public/voices");
 
 interface VoiceGenerationConfig {
   host: string;
@@ -88,23 +113,28 @@ async function synthesize(
   return response.arrayBuffer();
 }
 
-// WAVファイルの長さを取得（秒）
+// WAVファイルの長さを取得（秒） - Node.jsで直接解析
 function getWavDuration(filePath: string): number {
   try {
-    const result = execSync(
-      `python3 -c "import wave; w=wave.open('${filePath}','r'); print(w.getnframes()/w.getframerate())"`,
-      { encoding: "utf-8" }
-    );
-    return parseFloat(result.trim());
+    const buffer = fs.readFileSync(filePath);
+    if (buffer.toString("ascii", 0, 4) !== "RIFF") return 0;
+
+    // WAVヘッダー解析 (Little Endian)
+    // 24-27: Sample Rate, 28-31: Byte Rate, 40-43: Data Size
+    const byteRate = buffer.readUInt32LE(28);
+    const dataSize = buffer.readUInt32LE(40);
+
+    if (byteRate === 0) return 0;
+    return dataSize / byteRate;
   } catch (e) {
-    console.error(`Failed to get duration for ${filePath}`);
+    console.error(`Failed to get duration for ${filePath}: ${e}`);
     return 0;
   }
 }
 
 // メイン処理
 async function main() {
-  const host = "http://localhost:50021";
+  const host = "http://127.0.0.1:50021";
   const fps = 30;
   const playbackRate = 1.2;
 
@@ -128,6 +158,15 @@ async function main() {
   const characters: Map<string, number> = new Map([
     ["zundamon", 3],
     ["metan", 2],
+    ["tsumugi", 8], // 春日部つむぎ
+    ["aoyama_passionate", 81], // 青山龍星・熱血（小川賢太郎役）
+    ["kurono", 11], // 玄野武宏（ビジネスマン役）
+    ["mochiko", 20], // もち子さん（女性客役）
+    ["woman_summer", 2], // 女性（めたんの声）
+    ["businessman_old", 13], // ビジネスマン（青山龍星・標準）
+    ["stand_businessman_ojisan", 20], // もち子さん（優しい女性声）
+    ["himan_pocchari05_man", 81], // 青山龍星・熱血（元気な男性声）
+    ["ankomon", 113], // あんこもん（ノーマル）
   ]);
 
   // script.tsを読み込んでパース
@@ -139,17 +178,32 @@ async function main() {
   if (scriptDataMatch) {
     // 簡易パース（本番ではAST解析を使用）
     const dataStr = scriptDataMatch[1];
-    const lineMatches = dataStr.matchAll(
-      /\{\s*"?id"?:\s*(\d+),\s*"?character"?:\s*"([^"]+)",\s*"?text"?:\s*"([^"]+)"[\s\S]*?"?voiceFile"?:\s*"([^"]+)"/g
-    );
 
-    for (const match of lineMatches) {
-      scriptData.push({
-        id: parseInt(match[1]),
-        character: match[2],
-        text: match[3],
-        voiceFile: match[4],
-      });
+    // オブジェクト単位で分割（各セリフエントリ）
+    const objectMatches = dataStr.split(/\n\s*\},?\s*\n\s*\{/).map((s, i) => {
+      if (i === 0) return s; // 最初の要素
+      return '{' + s; // それ以降は { を補完
+    });
+
+    for (const objStr of objectMatches) {
+      // 各オブジェクトからフィールドを抽出（visual内のtextを避けるため、先頭近くのtextのみ）
+      const idMatch = objStr.match(/"id":\s*(\d+)/);
+      const characterMatch = objStr.match(/"character":\s*"([^"]+)"/);
+      const voiceFileMatch = objStr.match(/"voiceFile":\s*"([^"]+)"/);
+
+      // textはvisualの前に来るので、visual:より前の部分からのみ抽出
+      const visualIndex = objStr.indexOf('"visual"');
+      const textSearchArea = visualIndex > 0 ? objStr.substring(0, visualIndex) : objStr;
+      const textMatch = textSearchArea.match(/"text":\s*"([^"]+)"/);
+
+      if (idMatch && characterMatch && textMatch && voiceFileMatch) {
+        scriptData.push({
+          id: parseInt(idMatch[1]),
+          character: characterMatch[1],
+          text: textMatch[1],
+          voiceFile: voiceFileMatch[1],
+        });
+      }
     }
   }
 
@@ -187,7 +241,7 @@ async function main() {
 
       // 長さを取得してフレーム数を計算
       const duration = getWavDuration(outputPath);
-      const frames = Math.ceil(duration * fps * playbackRate);
+      const frames = Math.ceil((duration * fps) / playbackRate);
 
       durationsArray.push({
         id: line.id,
@@ -214,6 +268,7 @@ async function main() {
   for (const d of durationsArray) {
     console.log(`ID ${d.id}: durationInFrames: ${d.frames}, // ${d.duration.toFixed(2)}s`);
   }
+
 }
 
 main().catch(console.error);

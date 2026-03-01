@@ -52,6 +52,29 @@
 
 ---
 
+## ⚠️ 重要: script.yaml のキー名
+
+**セリフのキー名は `lines:` を使用すること！（`script:` ではない）**
+
+```yaml
+# config/script.yaml の正しい構造
+bgm:
+  src: "background.mp3"
+  volume: 0.15
+  loop: true
+
+lines:   # ← 必ず「lines」を使う
+  - id: 1
+    character: metan
+    text: "こんにちは！"
+    scene: 1
+    pauseAfter: 5
+```
+
+`script:` と書くと sync-script が認識せず、前のプロジェクトの内容が残る原因になる。
+
+---
+
 ## セリフデータの形式
 
 ### ファイル: `src/data/script.ts`
@@ -150,6 +173,8 @@ durationInFrames = 音声秒数 × 30fps × 1.2playbackRate
 | `npm run init` | 新規プロジェクト初期化 |
 | `npm run sync-settings` | YAML設定を反映 |
 | `npm run editor` | GUIエディター起動（http://localhost:3001） |
+| `python scripts/download-images.py --auto` | script.yamlから画像自動取得 |
+| `python scripts/add-images-to-script.py` | 取得画像をvisualに追加 |
 
 ---
 

@@ -1,0 +1,695 @@
+# キャラクターパーツ設定ファイル
+# このファイルで全キャラクターの表情・ポーズを一元管理
+
+zundamon:
+  # デフォルトパーツ（Noneの場合に使用）
+  default:
+    mouth: "*むふ"  # 基本の口を「むふ」に変更
+    eye: "*目セット"
+    eyebrow: "*普通眉"
+    right_arm: "*基本"
+    left_arm: "*基本"
+
+  # 表情バリエーション
+  emotions:
+    # 通常（口パク）- mouthは後方互換性のため
+    mouth:
+      close:
+        mouth: "*むふ"
+        eye: "*目セット"
+        eyebrow: "*普通眉"
+        right_arm: "*基本"
+        left_arm: "*基本"
+      open:
+        mouth: "*お"
+        eye: "*目セット"
+        eyebrow: "*普通眉"
+        right_arm: "*基本"
+        left_arm: "*基本"
+
+    normal:
+      close:
+        mouth: "*むふ"
+        eye: "*目セット"
+        eyebrow: "*普通眉"
+        right_arm: "*基本"
+        left_arm: "*基本"
+      open:
+        mouth: "*お"
+        eye: "*目セット"
+        eyebrow: "*普通眉"
+        right_arm: "*基本"
+        left_arm: "*基本"
+
+    # 嬉しい・元気（にっこり目）- 目は閉じたまま
+    happy:
+      close:
+        mouth: "*むふ"
+        eye: "*にっこり"
+        eyebrow: "*普通眉"
+        right_arm: "*基本"
+        left_arm: "*基本"
+      open:
+        mouth: "*ほー"
+        eye: "*にっこり"  # 目は閉じたまま（にっこりは元々目を閉じた表情）
+        eyebrow: "*普通眉"
+        right_arm: "*基本"
+        left_arm: "*基本"
+
+    # happy2 - 目は開けたまま
+    happy2:
+      close:
+        mouth: "*むふ"
+        eye: "*目セット"  # 目は開けたまま
+        eyebrow: "*普通眉"
+        right_arm: "*基本"
+        left_arm: "*基本"
+      open:
+        mouth: "*ほー"
+        eye: "*目セット"  # 目は開けたまま
+        eyebrow: "*普通眉"
+        right_arm: "*基本"
+        left_arm: "*基本"
+
+    # happy3 - 目は開けたまま、腕を上に挙げる
+    happy3:
+      close:
+        mouth: "*むふ"
+        eye: "*目セット"  # 目は開けたまま
+        eyebrow: "*上がり眉"
+        right_arm: "*手を挙げる"  # 腕を上に挙げる
+        left_arm: "*手を挙げる"  # 腕を上に挙げる
+      open:
+        mouth: "*ほあー"
+        eye: "*目セット"  # 目は開けたまま
+        eyebrow: "*上がり眉"
+        right_arm: "*手を挙げる"  # 腕を上に挙げる
+        left_arm: "*手を挙げる"  # 腕を上に挙げる
+
+    # 大喜び（にっこり2 + 手を挙げる）- 目は開けたまま
+    excited:
+      close:
+        mouth: "*むふ"
+        eye: "*目セット"  # 目は開けたまま
+        eyebrow: "*上がり眉"
+        right_arm: "*手を挙げる"
+        left_arm: "*手を挙げる"
+      open:
+        mouth: "*ほあー"
+        eye: "*目セット"  # 目は開けたまま
+        eyebrow: "*上がり眉"
+        right_arm: "*手を挙げる"
+        left_arm: "*手を挙げる"
+
+    # excited2 - 目は開けたまま
+    excited2:
+      close:
+        mouth: "*むふ"
+        eye: "*目セット"  # 目は開けたまま
+        eyebrow: "*上がり眉"
+        right_arm: "*手を挙げる"
+        left_arm: "*手を挙げる"
+      open:
+        mouth: "*ほあー"
+        eye: "*目セット"  # 目は開けたまま
+        eyebrow: "*上がり眉"
+        right_arm: "*手を挙げる"
+        left_arm: "*手を挙げる"
+
+    # 驚き（><目）
+    surprised:
+      close:
+        mouth: "*むふ"
+        eye: "*><"
+        eyebrow: "*上がり眉"
+        right_arm: "*手を挙げる"
+        left_arm: "*手を挙げる"
+      open:
+        mouth: "*んあー"
+        eye: "*><"
+        eyebrow: "*上がり眉"
+        right_arm: "*手を挙げる"
+        left_arm: "*手を挙げる"
+
+    # 大驚き（〇〇目）
+    shocked:
+      close:
+        mouth: "*むふ"
+        eye: "*〇〇"
+        eyebrow: "*上がり眉"
+        right_arm: "*手を挙げる"
+        left_arm: "*手を挙げる"
+      open:
+        mouth: "*ほあー"
+        eye: "*〇〇"
+        eyebrow: "*上がり眉"
+        right_arm: "*手を挙げる"
+        left_arm: "*手を挙げる"
+
+    # 考え中（目セット + 考える）- 口は「んへー」「んー」交互に
+    thinking:
+      close:
+        mouth: "*んへー"  # close版は「んへー」
+        eye: "*目セット"  # 普通の目
+        eyebrow: "*困り眉1"
+        right_arm: "*腰"
+        left_arm: "*考える"
+      open:
+        mouth: "*んー"  # open版は「んー」
+        eye: "*目セット"  # 普通の目
+        eyebrow: "*困り眉1"
+        right_arm: "*腰"
+        left_arm: "*考える"
+
+    # 悩み中（なごみ目 + 口元）- 口は「んー」「んへー」交互に
+    worried:
+      close:
+        mouth: "*んー"  # close版は「んー」
+        eye: "*なごみ目"
+        eyebrow: "*困り眉1"
+        right_arm: "*基本"
+        left_arm: "*口元"
+      open:
+        mouth: "*んへー"  # open版は「んへー」
+        eye: "*なごみ目"
+        eyebrow: "*困り眉1"
+        right_arm: "*基本"
+        left_arm: "*口元"
+
+    # 悲しい（UU目）- 目は開けたまま
+    sad:
+      close:
+        mouth: "*むふ"
+        eye: "*目セット"  # 目は開けたまま
+        eyebrow: "*困り眉2"
+        right_arm: "*基本"
+        left_arm: "*基本"
+      open:
+        mouth: "*お"
+        eye: "*目セット"  # 目は開けたまま
+        eyebrow: "*困り眉2"
+        right_arm: "*基本"
+        left_arm: "*基本"
+
+    # sad2 - 目は閉じたまま
+    sad2:
+      close:
+        mouth: "*むふ"
+        eye: "*UU"  # 目は閉じたまま
+        eyebrow: "*困り眉2"
+        right_arm: "*基本"
+        left_arm: "*基本"
+      open:
+        mouth: "*お"
+        eye: "*UU"  # 目は閉じたまま
+        eyebrow: "*困り眉2"
+        right_arm: "*基本"
+        left_arm: "*基本"
+
+    # 苦しむ（><目 + 苦しむ）
+    pain:
+      close:
+        mouth: "*むふ"
+        eye: "*><"
+        eyebrow: "*困り眉2"
+        right_arm: "*苦しむ"
+        left_arm: "*苦しむ"
+      open:
+        mouth: "*んあー"
+        eye: "*><"
+        eyebrow: "*困り眉2"
+        right_arm: "*苦しむ"
+        left_arm: "*苦しむ"
+
+    # 怒り（怒り眉 + 腰）
+    angry:
+      close:
+        mouth: "*むふ"
+        eye: "*ジト目"
+        eyebrow: "*怒り眉"
+        right_arm: "*腰"
+        left_arm: "*腰"
+      open:
+        mouth: "*んへー"
+        eye: "*ジト目"
+        eyebrow: "*怒り眉"
+        right_arm: "*腰"
+        left_arm: "*腰"
+
+    # 細め目（嬉しそう）
+    pleased:
+      close:
+        mouth: "*むふ"
+        eye: "*細め目"
+        eyebrow: "*普通眉"
+        right_arm: "*基本"
+        left_arm: "*基本"
+      open:
+        mouth: "*ほー"
+        eye: "*細め目"
+        eyebrow: "*普通眉"
+        right_arm: "*基本"
+        left_arm: "*基本"
+
+    # 恋する（細め目ハート + 胸元）- 右腕がない
+    love:
+      close:
+        mouth: "*むふ"
+        eye: "*細め目ハート"
+        eyebrow: "*普通眉"
+        right_arm: null  # 右腕がない（非表示）
+        left_arm: "*基本"
+      open:
+        mouth: "*ほあー"
+        eye: "*細め目ハート"
+        eyebrow: "*普通眉"
+        right_arm: null  # 右腕がない（非表示）
+        left_arm: "*基本"
+
+    # 上を見る（上向き目 + 指差し）
+    lookup:
+      close:
+        mouth: "*むふ"
+        eye: "*上向き"
+        eyebrow: "*普通眉"
+        right_arm: "*指差し"
+        left_arm: "*基本"
+      open:
+        mouth: "*お"
+        eye: "*上向き"
+        eyebrow: "*普通眉"
+        right_arm: "*指差し"
+        left_arm: "*基本"
+
+    # もっと上を見る（上向き2）
+    lookup2:
+      close:
+        mouth: "*むふ"
+        eye: "*上向き2"
+        eyebrow: "*上がり眉"
+        right_arm: "*指差し"
+        left_arm: "*基本"
+      open:
+        mouth: "*お"
+        eye: "*上向き2"
+        eyebrow: "*上がり眉"
+        right_arm: "*指差し"
+        left_arm: "*基本"
+
+    # さらに上（上向き3）
+    lookup3:
+      close:
+        mouth: "*むふ"
+        eye: "*上向き3"
+        eyebrow: "*上がり眉"
+        right_arm: "*指差し"
+        left_arm: "*基本"
+      open:
+        mouth: "*お"
+        eye: "*上向き3"
+        eyebrow: "*上がり眉"
+        right_arm: "*指差し"
+        left_arm: "*基本"
+
+    # 混乱（ぐるぐる目）- 目は切り替えなし（ぐるぐるのまま）
+    confused:
+      close:
+        mouth: "*むふ"
+        eye: "*ぐるぐる"  # 目は切り替えなし
+        eyebrow: "*困り眉2"
+        right_arm: "*基本"
+        left_arm: "*口元"
+      open:
+        mouth: "*んあー"
+        eye: "*ぐるぐる"  # 目は切り替えなし
+        eyebrow: "*困り眉2"
+        right_arm: "*基本"
+        left_arm: "*口元"
+
+    # 説明（指差し + マイク）
+    explain:
+      close:
+        mouth: "*むふ"
+        eye: "*目セット"
+        eyebrow: "*普通眉"
+        right_arm: "*指差し"
+        left_arm: "*マイク"
+      open:
+        mouth: "*お"
+        eye: "*目セット"
+        eyebrow: "*普通眉"
+        right_arm: "*指差し"
+        left_arm: "*マイク"
+
+    # 内緒話（ひそひそ + 口元）
+    whisper:
+      close:
+        mouth: "*むふ"
+        eye: "*細め目"
+        eyebrow: "*普通眉"
+        right_arm: "*口元"
+        left_arm: "*ひそひそ"
+      open:
+        mouth: "*はへえ"
+        eye: "*細め目"
+        eyebrow: "*普通眉"
+        right_arm: "*口元"
+        left_arm: "*ひそひそ"
+
+metan:
+  # デフォルトパーツ
+  default:
+    mouth: "*む"  # 基本の口を「む」に変更
+    eye: "*目セット"
+    eyebrow: "*ごきげん"
+    right_arm: "*指差す"
+    left_arm: "*マイク"
+
+  # 表情バリエーション
+  emotions:
+    # 通常（口パク）- mouthは後方互換性のため
+    mouth:
+      close:
+        mouth: "*む"
+        eye: "*目セット"
+        eyebrow: "*ごきげん"
+        right_arm: "*指差す"
+        left_arm: "*マイク"
+      open:
+        mouth: "*お"
+        eye: "*目セット"
+        eyebrow: "*ごきげん"
+        right_arm: "*指差す"
+        left_arm: "*マイク"
+
+    normal:
+      close:
+        mouth: "*む"
+        eye: "*目セット"
+        eyebrow: "*ごきげん"
+        right_arm: "*指差す"
+        left_arm: "*マイク"
+      open:
+        mouth: "*お"
+        eye: "*目セット"
+        eyebrow: "*ごきげん"
+        right_arm: "*指差す"
+        left_arm: "*マイク"
+
+    # 嬉しい（ごきげん眉）
+    happy:
+      close:
+        mouth: "*む"
+        eye: "*目セット"
+        eyebrow: "*ごきげん"
+        right_arm: "*指差す"
+        left_arm: "*マイク"
+      open:
+        mouth: "*にやり"
+        eye: "*目セット"
+        eyebrow: "*ごきげん"
+        right_arm: "*指差す"
+        left_arm: "*マイク"
+
+    # 大喜び（ほほえみ + ごきげん）
+    excited:
+      close:
+        mouth: "*ほほえみ"
+        eye: "*目セット"
+        eyebrow: "*ごきげん"
+        right_arm: "*指差す"
+        left_arm: "*マイク"
+      open:
+        mouth: "*▽"
+        eye: "*目セット"
+        eyebrow: "*ごきげん"
+        right_arm: "*指差す"
+        left_arm: "*マイク"
+
+    # 驚き（><目 + 手をかざす）- 見開きの目
+    surprised:
+      close:
+        mouth: "*む"
+        eye: "*○○"  # 見開きの目
+        eyebrow: "*ごきげん"
+        right_arm: "*手をかざす"
+        left_arm: "*普通"
+      open:
+        mouth: "*わあー"
+        eye: "*○○"  # 見開きの目
+        eyebrow: "*ごきげん"
+        right_arm: "*手をかざす"
+        left_arm: "*普通"
+
+    # 大驚き（○○目）
+    shocked:
+      close:
+        mouth: "*△"
+        eye: "*○○"
+        eyebrow: "*ごきげん"
+        right_arm: "*手をかざす"
+        left_arm: "*普通"
+      open:
+        mouth: "*わあー"
+        eye: "*○○"
+        eyebrow: "*ごきげん"
+        right_arm: "*手をかざす"
+        left_arm: "*普通"
+
+    # 考え中（こまり眉 + 口元に指）
+    thinking:
+      close:
+        mouth: "*む"
+        eye: "*目セット"
+        eyebrow: "*こまり"
+        right_arm: "*普通"
+        left_arm: "*口元に指"
+      open:
+        mouth: "*んー"
+        eye: "*目セット"
+        eyebrow: "*こまり"
+        right_arm: "*普通"
+        left_arm: "*口元に指"
+
+    # 悩み（こまり眉 + 目閉じ）- 口は「んー」「うえー」交互に
+    worried:
+      close:
+        mouth: "*んー"  # close版は「んー」
+        eye: "*目閉じ"
+        eyebrow: "*こまり"
+        right_arm: "*普通"
+        left_arm: "*口元に指"
+      open:
+        mouth: "*うえー"  # open版は「うえー」
+        eye: "*目閉じ"
+        eyebrow: "*こまり"
+        right_arm: "*普通"
+        left_arm: "*口元に指"
+
+    # 深く悩む（目閉じ2）- 口は「む」「お」を交互に
+    worried2:
+      close:
+        mouth: "*む"  # close版は「む」
+        eye: "*目閉じ2"
+        eyebrow: "*こまり"
+        right_arm: "*普通"
+        left_arm: "*口元に指"
+      open:
+        mouth: "*お"  # open版は「お」
+        eye: "*目閉じ2"
+        eyebrow: "*こまり"
+        right_arm: "*普通"
+        left_arm: "*口元に指"
+
+    # 悲しい（><目 + こまり眉）
+    sad:
+      close:
+        mouth: "*む"
+        eye: "*><"
+        eyebrow: "*こまり"
+        right_arm: "*普通"
+        left_arm: "*普通"
+      open:
+        mouth: "*うえー"
+        eye: "*><"
+        eyebrow: "*こまり"
+        right_arm: "*普通"
+        left_arm: "*普通"
+
+    # 怒り（おこ眉）
+    angry:
+      close:
+        mouth: "*む"
+        eye: "*目セット"
+        eyebrow: "*おこ"
+        right_arm: "*普通"
+        left_arm: "*普通"
+      open:
+        mouth: "*いー"
+        eye: "*目セット"
+        eyebrow: "*おこ"
+        right_arm: "*普通"
+        left_arm: "*普通"
+
+    # ちょっと怒り（ややおこ）- 口は「む」「△」を交互に
+    slightly_angry:
+      close:
+        mouth: "*む"  # close版は「む」
+        eye: "*目セット"
+        eyebrow: "*ややおこ"
+        right_arm: "*指差す"
+        left_arm: "*普通"
+      open:
+        mouth: "*△"  # open版は「△」
+        eye: "*目セット"
+        eyebrow: "*ややおこ"
+        right_arm: "*指差す"
+        left_arm: "*普通"
+
+    # 混乱（ぐるぐる目）- 口は「んー」「うえー」を交互に
+    confused:
+      close:
+        mouth: "*んー"  # close版は「んー」
+        eye: "*ぐるぐる"
+        eyebrow: "*こまり"
+        right_arm: "*普通"
+        left_arm: "*口元に指"
+      open:
+        mouth: "*うえー"  # open版は「うえー」
+        eye: "*ぐるぐる"
+        eyebrow: "*こまり"
+        right_arm: "*普通"
+        left_arm: "*口元に指"
+
+    # 真剣（serious）- 口は「む」「△」を交互に
+    serious:
+      close:
+        mouth: "*む"  # close版は「む」
+        eye: "*目セット"
+        eyebrow: "*ごきげん"
+        right_arm: "*指差す"
+        left_arm: "*普通"
+      open:
+        mouth: "*△"  # open版は「△」
+        eye: "*目セット"
+        eyebrow: "*ごきげん"
+        right_arm: "*指差す"
+        left_arm: "*普通"
+
+    # 見上げる（見上げ目）
+    lookup:
+      close:
+        mouth: "*む"
+        eye: "*見上げ"
+        eyebrow: "*ごきげん"
+        right_arm: "*指差す"
+        left_arm: "*マイク"
+      open:
+        mouth: "*お"
+        eye: "*見上げ"
+        eyebrow: "*ごきげん"
+        right_arm: "*指差す"
+        left_arm: "*マイク"
+
+    # もっと見上げる（見上げ2）
+    lookup2:
+      close:
+        mouth: "*む"
+        eye: "*見上げ2"
+        eyebrow: "*ごきげん"
+        right_arm: "*指差す"
+        left_arm: "*マイク"
+      open:
+        mouth: "*お"
+        eye: "*見上げ2"
+        eyebrow: "*ごきげん"
+        right_arm: "*指差す"
+        left_arm: "*マイク"
+
+    # 内緒話（ひそひそ + 口元に指）
+    whisper:
+      close:
+        mouth: "*む"
+        eye: "*目セット"
+        eyebrow: "*ごきげん"
+        right_arm: "*普通"
+        left_arm: "*ひそひそ"
+      open:
+        mouth: "*にやり"
+        eye: "*目セット"
+        eyebrow: "*ごきげん"
+        right_arm: "*普通"
+        left_arm: "*ひそひそ"
+
+    # 抱える（抱える腕）
+    holding:
+      close:
+        mouth: "*む"
+        eye: "*目セット"
+        eyebrow: "*ごきげん"
+        right_arm: "*指差す"
+        left_arm: "*抱える"
+      open:
+        mouth: "*お"
+        eye: "*目セット"
+        eyebrow: "*ごきげん"
+        right_arm: "*指差す"
+        left_arm: "*抱える"
+
+    # ぺろり（舌出し）
+    teasing:
+      close:
+        mouth: "*ぺろり"
+        eye: "*目セット"
+        eyebrow: "*ごきげん"
+        right_arm: "*指差す"
+        left_arm: "*マイク"
+      open:
+        mouth: "*ぺろり"
+        eye: "*目セット"
+        eyebrow: "*ごきげん"
+        right_arm: "*指差す"
+        left_arm: "*マイク"
+
+    # 太眉バージョン（強調）
+    bold_happy:
+      close:
+        mouth: "*む"
+        eye: "*目セット"
+        eyebrow: "*太眉ごきげん"
+        right_arm: "*指差す"
+        left_arm: "*マイク"
+      open:
+        mouth: "*にやり"
+        eye: "*目セット"
+        eyebrow: "*太眉ごきげん"
+        right_arm: "*指差す"
+        left_arm: "*マイク"
+
+    bold_worried:
+      close:
+        mouth: "*む"  # close版は「む」
+        eye: "*目セット"
+        eyebrow: "*太眉こまり"
+        right_arm: "*普通"
+        left_arm: "*口元に指"
+      open:
+        mouth: "*お"  # open版は「お」
+        eye: "*目セット"
+        eyebrow: "*太眉こまり"
+        right_arm: "*普通"
+        left_arm: "*口元に指"
+
+    bold_angry:
+      close:
+        mouth: "*む"
+        eye: "*目セット"
+        eyebrow: "*太眉おこ"
+        right_arm: "*普通"
+        left_arm: "*普通"
+      open:
+        mouth: "*いー"
+        eye: "*目セット"
+        eyebrow: "*太眉おこ"
+        right_arm: "*普通"
+        left_arm: "*普通"

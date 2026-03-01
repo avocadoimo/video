@@ -1,6 +1,6 @@
 interface HeaderProps {
-  currentTab: 'script' | 'settings';
-  onTabChange: (tab: 'script' | 'settings') => void;
+  currentTab: 'script' | 'settings' | 'telop';
+  onTabChange: (tab: 'script' | 'settings' | 'telop') => void;
 }
 
 export function Header({ currentTab, onTabChange }: HeaderProps) {
@@ -30,6 +30,16 @@ export function Header({ currentTab, onTabChange }: HeaderProps) {
           }`}
         >
           Settings
+        </button>
+        <button
+          onClick={() => onTabChange('telop')}
+          className={`px-4 py-2 rounded-lg transition-colors ${
+            currentTab === 'telop'
+              ? 'bg-blue-600 text-white'
+              : 'bg-gray-700 text-gray-300 hover:bg-gray-600'
+          }`}
+        >
+          Telop Styles
         </button>
       </nav>
     </header>

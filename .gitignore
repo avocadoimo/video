@@ -28,3 +28,36 @@ npm-debug.log*
 
 # Generated voices (optional - uncomment if you don't want to track)
 # public/voices/
+
+# Projects folder: exclude most projects, keep specific ones
+projects/K-POP第五世代ヨジャグループ人気ランキング-20260207/
+projects/R1-2026-prediction-20260209/
+projects/zensho-documentary-20260209/
+projects/はま寿司tier表-20260216/
+projects/ドリームワークス設立秘話-20260211/
+projects/バラエティテロップテスト-20260211/
+projects/フラットアース解説-20260208/
+projects/口パクテスト漫談-20260211/
+projects/新社会人向け住みやすい町ランキング-20260207/
+projects/池袋ラーメン-20260207/
+projects/超かぐや姫-20260218/
+projects/過大評価されてる食べ物ランキング-20260208/
+projects/過大評価芸人ランキング-20260208/
+
+# Exclude large generated files within projects
+projects/*/voices/
+projects/*/out/
+projects/*/bgm/
+projects/*/se/
+projects/*/fonts/
+projects/*/textures/
+projects/*/images/
+projects/*/backgrounds/
+projects/*/effects/
+projects/*/reference/
+
+# Analysis frames
+analysis_frames/
+
+# Reference video files
+public/reference/
